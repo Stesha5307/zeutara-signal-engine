@@ -159,7 +159,7 @@ Set `HUBSPOT_ACCESS_TOKEN` in `.env`. Create a Private App in HubSpot at Setting
 
 ## What this prototype does NOT do
 
-Deliberately out of scope (documented here as the "two more days" list):
+Deliberately out of scope ("If I had two more days" - here are some things I would consider adding):
 
 - **LinkedIn hiring signal detection** — requires Playwright + LinkedIn auth; adds the highest-value timing trigger. Next component to build.
 - **X/Twitter intent monitoring** — requires Twitter API v2 subscription ($100/month). Would add 15–20 points of signal quality.
@@ -182,4 +182,4 @@ python -m pytest tests/ -v
 ## AI tools used
 
 - **Claude (Anthropic)** — core ICP scoring engine; also used for architecture design and this README
-- **Claude web search** — benchmark research for the defending paper
+- **Gemmini** — benchmark research for the defending paper
